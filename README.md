@@ -34,13 +34,15 @@ O cenário automatizado realiza as seguintes etapas:
 
 ---
 
-## Tecnologias utilizadas
+## Escolha das bibliotecas
 
-O projeto foi desenvolvido utilizando as tecnologias propostas no desafio técnico:
+Conforme proposto no desafio técnico, o projeto foi desenvolvido utilizando:
 
 - Playwright;
 - TypeScript;
 - Node.js.
+
+O Playwright foi utilizado para a implementação da automação dos testes end-to-end, enquanto o TypeScript foi utilizado para proporcionar maior organização, tipagem e manutenção do código.
 
 ---
 
@@ -48,10 +50,10 @@ O projeto foi desenvolvido utilizando as tecnologias propostas no desafio técni
 
 Durante o desenvolvimento do projeto, foram adotadas as seguintes abordagens:
 
-- Utilização do padrão Page Object Model (POM) para organização do código;
-- Separação das responsabilidades em páginas específicas da aplicação;
-- Utilização de uma função para geração dinâmica de usuários durante o cadastro;
-- Utilização de assertions ao longo do fluxo para validação das regras de negócio;
+- Utilização do padrão Page Object Model (POM) para organização do código.
+- Separação das responsabilidades em páginas específicas da aplicação.
+- Utilização de uma função para geração dinâmica de usuários durante o cadastro.
+- Utilização de assertions ao longo do fluxo para validação dos comportamentos esperados da aplicação.
 - Organização do projeto em camadas, visando facilitar a manutenção e reutilização do código.
 
 ---
@@ -60,7 +62,7 @@ Durante o desenvolvimento do projeto, foram adotadas as seguintes abordagens:
 
 O projeto foi organizado da seguinte forma:
 
-```
+```text
 .
 ├── pages
 │   ├── HomePage.ts
@@ -83,21 +85,25 @@ O projeto foi organizado da seguinte forma:
 
 ### Organização das pastas
 
-- pages: contém as ações e elementos de cada página da aplicação;
-- tests: contém os cenários automatizados;
-- utils: contém funções auxiliares utilizadas nos testes.
+- pages: contém as ações e elementos de cada página da aplicação.
+- tests: contém os cenários automatizados.
+- utils: contém funções auxiliares utilizadas durante os testes.
 
 ---
 
 ## Diferenciais implementados
 
-Os seguintes diferenciais foram implementados durante o desenvolvimento do projeto:
+Durante o desenvolvimento do projeto, foram implementados os seguintes diferenciais:
 
-- Utilização do padrão Page Object Model (POM);
-- Geração dinâmica de usuários para evitar conflitos durante os testes de cadastro;
-- Código organizado e reutilizável;
-- Assertions distribuídas ao longo do fluxo automatizado;
-- Utilização do relatório HTML nativo do Playwright.
+- Utilização do padrão Page Object Model (POM), permitindo melhor separação das responsabilidades e maior facilidade de manutenção do código.
+
+- Geração dinâmica de usuários para evitar conflitos durante os testes de cadastro.
+
+- Utilização de assertions distribuídas ao longo do fluxo automatizado para validar os comportamentos esperados da aplicação.
+
+- Organização do projeto em camadas (pages, tests e utils), visando maior legibilidade e reutilização do código.
+
+- Utilização do relatório HTML nativo do Playwright para análise dos resultados dos testes executados.
 
 ---
 
